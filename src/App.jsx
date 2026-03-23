@@ -317,7 +317,7 @@ function App() {
               ))}
               {/* Total row */}
               <div style={{ display: 'flex', minHeight: '38px' }}>
-                <div style={{ flex: 1, padding: '10px 14px', textAlign: 'right', fontWeight: '500', borderRight: '1px solid #111', display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }}>TOTAL DUE</div>
+                <div style={{ flex: 1, padding: '10px 14px', textAlign: 'right', fontWeight: '500', borderRight: '1px solid #111', display: 'flex', alignItems: 'center', justifyContent: 'flex-end', fontSize: '8pt' }}>TOTAL DUE</div>
                 <div style={{ width: '90px', flexShrink: 0, padding: '10px 14px', textAlign: 'center', fontWeight: '500', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>£{formatAmount(totalDue)}</div>
               </div>
             </div>
